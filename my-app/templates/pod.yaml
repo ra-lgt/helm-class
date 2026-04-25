@@ -1,0 +1,10 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: {{ .Release.Name }}-pod
+spec:
+  containers:
+  - name: {{ .Values.container.name }}
+    image: {{ .Values.container.imageName }}:{{ .Values.container.imageTag }}
+    ports:
+    - containerPort: {{ .Values.container.port }}

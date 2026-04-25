@@ -1,0 +1,5 @@
+container:
+  name: "ajay"
+  imageName: "nginx"
+  imageTag: "1.14.2"
+  port: 80

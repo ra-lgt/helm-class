@@ -1,0 +1,34 @@
+helm create my-app
+2017  helm package .
+ 2018  helm install full-coral my-app-0.1.0.tgz 
+ 2019  helm list
+ 2020  helm delete full-coral
+ 2021  helm install super-app my-app-0.1.0.tgz 
+ 2022  helm list
+ 2023  helm delete super-app
+ 2024  kubectl get po
+ 2025  helm package .
+ 2026  helm install super-app my-app-0.1.0.tgz  --dry-run
+ 2027  helm --help
+ 2028  helm install --help
+ 2029  clear
+ 2030  helm install super-app my-app-0.1.0.tgz  --dry-run
+ 2031  kubectl get configmap
+ 2032  helm package .
+ 2033  helm install super-app my-app-0.1.0.tgz  --dry-run
+ 2034  helm package .
+ 2035  helm install super-app my-app-0.1.0.tgz  --dry-run
+ 2036  helm package .
+ 2037  helm install super-app my-app-0.1.0.tgz  --dry-run
+ 2038  helm package .
+ 2039  helm install super-app my-app-0.1.0.tgz  --dry-run
+ 2040  kubectl get pod
+ 2041  helm install super-app my-app-0.1.0.tgz
+ 2042  helm package .
+ 2043  helm install super-app my-app-0.1.0.tgz
+ 2044  helm list
+ 2045  helm delete super-app
+ 2046  helm install super-app my-app-0.1.0.tgz
+ 2047  kubectl get po
+ 2048  helm delete super-app
+ 2049  kubectl get po
