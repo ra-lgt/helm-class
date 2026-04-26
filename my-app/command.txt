@@ -32,3 +32,22 @@ helm create my-app
  2047  kubectl get po
  2048  helm delete super-app
  2049  kubectl get po
+
+ 2007  kubectl get ns
+ 2008  helm install super-app ./my-app-0.1.0.tgz -n app
+ 2009  kubectl get ns app
+ 2010  kubectl create ns app
+ 2011  kubectl get ns
+ 2012  helm install super-app ./my-app-0.1.0.tgz -n app
+ 2013  kubectl get po
+ 2014  kubectl get configmap
+ 2015  kubectl get po -n app
+ 2016  helm list
+ 2017  helm list -n app
+ 2018  helm delete super-app -n app
+ 2019  helm package .
+ 2020  helm install super-app ./my-app-0.1.0.tgz -n app
+ 2021  kubectl get po -n app
+ 2022  helm delete super-app -n app
+ 2023  helm install super-app ./my-app-0.1.0.tgz -n app --set container.name="admin" --dry-run
+ 2024  helm install super-app ./my-app-0.1.0.tgz -n app --dry-run
